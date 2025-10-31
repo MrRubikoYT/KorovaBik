@@ -1,0 +1,10 @@
+C:\Users\Kondr\Desktop\Visual Studio 2022\Algoritmizacia\KorovaBik\KorovaBik\obj\Debug\KorovaBik.csproj.AssemblyReference.cache
+C:\Users\Kondr\Desktop\Visual Studio 2022\Algoritmizacia\KorovaBik\KorovaBik\obj\Debug\KorovaBik.Form1.resources
+C:\Users\Kondr\Desktop\Visual Studio 2022\Algoritmizacia\KorovaBik\KorovaBik\obj\Debug\KorovaBik.Properties.Resources.resources
+C:\Users\Kondr\Desktop\Visual Studio 2022\Algoritmizacia\KorovaBik\KorovaBik\obj\Debug\KorovaBik.csproj.GenerateResource.cache
+C:\Users\Kondr\Desktop\Visual Studio 2022\Algoritmizacia\KorovaBik\KorovaBik\obj\Debug\KorovaBik.csproj.CoreCompileInputs.cache
+C:\Users\Kondr\Desktop\Visual Studio 2022\Algoritmizacia\KorovaBik\KorovaBik\bin\Debug\KorovaBik.exe.config
+C:\Users\Kondr\Desktop\Visual Studio 2022\Algoritmizacia\KorovaBik\KorovaBik\bin\Debug\KorovaBik.exe
+C:\Users\Kondr\Desktop\Visual Studio 2022\Algoritmizacia\KorovaBik\KorovaBik\bin\Debug\KorovaBik.pdb
+C:\Users\Kondr\Desktop\Visual Studio 2022\Algoritmizacia\KorovaBik\KorovaBik\obj\Debug\KorovaBik.exe
+C:\Users\Kondr\Desktop\Visual Studio 2022\Algoritmizacia\KorovaBik\KorovaBik\obj\Debug\KorovaBik.pdb
